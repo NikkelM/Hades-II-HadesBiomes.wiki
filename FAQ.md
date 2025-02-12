@@ -1,0 +1,35 @@
+# FAQ
+
+> [!INFO]
+> This page is still under construction.
+
+### Do I need to own Hades to play with this mod?
+
+Yes.
+
+### Can you update the mod so I don't need Hades to use it?
+
+No.
+
+### Does mod \*x\* work with this mod?
+
+Most mods should be compatible.
+The following is a non-exhaustive list of mods that are known to not be compatible:
+
+- None so far
+
+### Something broke and my save is corrupted/\*x\* doesn't work anymore!
+
+Not all mods will work with this mod, so if you recently installed a new mod or there was an update to a mod or the game, that might be the issue.
+Try disabling other mods and open an issue in this repository if you think the mods should work at the same time.
+
+Try reinstalling the mod first by setting both `uninstall` and `firstTimeSetup` in the mod config to `true` and running the game.
+If that doesn't work, set only `uninstall` to `true`, run the game and then remove the mod from r2modman.
+
+If you see an error in the console window that the game cannot be installed because there is an active modded run in your save file, start a new normal run.
+If you can't do that, set `uninstall` to the value the error message tells you. 
+This might break things in your save file, so don't do it if you don't have to.
+
+If that doesn't work, open an issue in this repository and upload your save files to it so I can investigate the issue.
+Use one of the backed up save files you should have created when you installed the mod.
+
