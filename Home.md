@@ -1,6 +1,8 @@
 > [!NOTE]
 > This page is still under construction.
 
+# FAQ
+
 ### Do I need to own Hades to play with this mod?
 
 Yes.
