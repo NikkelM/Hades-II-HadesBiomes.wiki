@@ -13,10 +13,16 @@ It is recommended to have both Hades and Hades II installed through the same pla
 
 ## Installation
 
-> [!WARNING]
+> [!CAUTION]
 > You should always make backups of your save files before installing mods, and regularly create new backups when using mods.
 > If something changes in the game, mods might break and corrupt your save files.
 > There is no guarantee that a mod cannot corrupt your save files, so make sure you have backups ready.
+
+> [!WARNING]
+> If you have modded Hades, please remove any mods before installing and when playing Hades II with this mod enabled, as mods for Hades directly modify game files and very likely will interfere with this mod's ability to read required data.
+> You can uninstall mods by renaming the `Mods` folder in your Hades installation to something else, and running `modimporter.exe`.
+> To re-enable mods when playing Hades, rename the folder to `Mods` and run `modimporter.exe` again.
+> Do not play Hades II with this mod while Hades mods are enabled!
 
 Add the mod to your r2modman profile as you would any other mod.
 r2modman will automatically install any other mods this mod needs to work correctly.
