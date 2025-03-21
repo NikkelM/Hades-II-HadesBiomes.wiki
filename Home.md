@@ -11,7 +11,11 @@ Yes.
 
 No.
 
-### Does mod \*x\* work with this mod?
+### Do Hades mods (like Olympus Extra) work with this mod?
+
+Mods for Hades will *not* work with this mod, as it only implements certain game elements from Hades into Hades II. While using this mod please uninstall all Hades mods first to prevent any conflicts.
+
+### Does mod \*x\* for Hades II work with this mod?
 
 Most mods should be compatible.
 The following is a non-exhaustive list of mods that are known to not be compatible:
