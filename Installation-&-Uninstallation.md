@@ -33,6 +33,8 @@ You may want to start the game once with the mod enabled to have r2modman genera
 
 That's it - when first starting the game, the mod will copy any required files from your Hades installation into your Hades II installation.
 
+Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
+
 > [!NOTE]
 > With the current approach, these files will stay in your game folder and be read by the game even if you switch r2modman profiles or play vanilla.
 > This is not expected to cause any issues, as the data within these files should just not have any effect in these cases.
