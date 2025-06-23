@@ -22,6 +22,11 @@ The following is a non-exhaustive list of mods that are known to not be compatib
 
 - None so far
 
+### When first starting/installing the mod, my game stops responding/I see a black screen!
+
+When the game is first started with the mod installed, it needs to copy some files from your Hades game folder to the Hades II folder. Depending on your hardware, this may take a little longer and cause the game to seemingly freeze.
+Please don't close the game, instead, monitor the installation progress through the Hell2Modding console that is opened when you start the game modded.
+
 ### Something broke and my save is corrupted/\*x\* doesn't work anymore!
 
 Not all mods will work with this mod, so if you recently installed a new mod or there was an update to a mod or the game, that might be the issue.
