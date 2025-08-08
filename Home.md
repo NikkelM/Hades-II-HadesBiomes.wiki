@@ -35,10 +35,8 @@ Try disabling other mods and open an issue in this repository if you think the m
 Try reinstalling the mod first by setting both `uninstall` and `firstTimeSetup` in the mod config to `true` and running the game.
 If that doesn't work, set only `uninstall` to `true`, run the game and then remove the mod from r2modman.
 
-If you see an error in the console window that the game cannot be installed because there is an active modded run in your save file, start a new normal run.
+If you see an error in the console window that the game cannot be uninstalled because there is an active modded run in your save file, start a new normal run.
 If you can't do that, set `uninstall` to the value the error message tells you. 
 This might break things in your save file, so don't do it if you don't have to.
 
 If that doesn't work, open an issue in this repository and upload your save files to it so I can investigate the issue.
-Use one of the backed up save files you should have created when you installed the mod.
-
