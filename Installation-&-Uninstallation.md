@@ -29,9 +29,11 @@ r2modman will automatically install any other mods this mod needs to work correc
 
 If you have both Hades and Hades II installed in the same folder (i.e. the default `steamapps/common` folder for Steam games), you don't need to do anything else.
 Otherwise, change the `hadesGameFolder` config option in the mod config to point to your Hades installation folder, as an absolute path.
-You may want to start the game once with the mod enabled to have r2modman generate the config file.
+You will need to start the game once with the mod enabled to have r2modman generate the config file.
 
 That's it - when first starting the game, the mod will copy any required files from your Hades installation into your Hades II installation.
+This installation may take a while depending on your hardware, and you will see a black screen during the process.
+Windows may tell you the application is unresponsive - select waiting for it to respond and give it some time.
 
 Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
 
@@ -62,9 +64,9 @@ If you see an error like the following in the console when trying to uninstall t
 
 it means that for one of your save files, you are currently, or were most recently, in a modded run.
 The game remembers the most recent run and tries to load data from it when a save file is loaded.
-If you uninstall the mod, this will likely corrupt the current save file and you will need to load a backup, which may or may not exist.
+If you uninstall the mod, this will likely corrupt the current save file as logic the mod added is no longer available and you will need to load a backup save file, which may or may not exist.
 
-You should start any non-modded run in all of your save files before trying to uninstall the mod.
+You should start a non-modded run in all of your save files before trying to uninstall the mod.
 If you think the error message is incorrect, you can set the `uninstall` config option to the value indicated by the error message to force an uninstallation.
 This is highly likely to corrupt your current save file, so make sure you have a good reason to do this, and have a backup save file ready.
 
