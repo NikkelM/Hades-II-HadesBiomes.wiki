@@ -1,6 +1,3 @@
-> [!NOTE]
-> This page is still under construction.
-
 ## Prerequisites
 
 In order to use this mod you _must_ have Hades installed on your system when playing Hades II.
@@ -21,17 +18,15 @@ It is recommended to have both Hades and Hades II installed through the same pla
 > [!WARNING]
 > If you have modded Hades, please remove any mods before installing and when playing Hades II with this mod enabled, as mods for Hades directly modify game files and very likely will interfere with this mod's ability to read required data.
 > You can uninstall mods by renaming the `Mods` folder in your Hades installation to something else, and running `modimporter.exe`.
-> To re-enable mods when playing Hades, rename the folder to `Mods` and run `modimporter.exe` again.
-> Do not play Hades II with this mod while Hades mods are enabled!
 
 Add the mod to your r2modman profile as you would any other mod.
 r2modman will automatically install any other mods this mod needs to work correctly.
 
 If you have both Hades and Hades II installed in the same folder (i.e. the default `steamapps/common` folder for Steam games), you don't need to do anything else.
-Otherwise, change the `hadesGameFolder` config option in the mod config to point to your Hades installation folder, as an absolute path.
+Otherwise, change the `hadesGameFolder` config option in the mod config to point to the folder that contains your Hades installation, as an absolute path (by copying the path from your Windows Explorer address bar).
 You will need to start the game once with the mod enabled to have r2modman generate the config file.
 
-That's it - when first starting the game, the mod will copy any required files from your Hades installation into your Hades II installation.
+That's it - when you next start the game, the mod will copy any required files from your Hades installation into your Hades II installation.
 This installation may take a while depending on your hardware, and you will see a black screen during the process.
 Windows may tell you the application is unresponsive - select waiting for it to respond and give it some time.
 
