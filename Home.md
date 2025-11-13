@@ -28,9 +28,9 @@ To reinstall your Hades mods, rename the folder back to `Mods` and run `modimpor
 </details>
 
 <details>
-<summary><h3>Does mod \*x\* for Hades II work with this mod?</h3></summary>
+<summary><h3>Does mod *x* for Hades II work with this mod?</h3></summary>
 
-Most mods should be compatible, but it is not guaranteed that their functionality will also work in Hades runs.
+Most mods should be compatible, but it is not guaranteed that their features will also work in Hades runs.
 
 The following is a non-exhaustive list of mods that are known to not be compatible:
 
@@ -46,10 +46,10 @@ Please don't close the game, instead, monitor the installation progress through 
 </details>
 
 <details>
-<summary><h3>Something broke and my save is corrupted/\*x\* doesn't work anymore!</h3></summary>
+<summary><h3>Something broke and my save is corrupted/x doesn't work anymore!</h3></summary>
 
 Not all mods will work with this mod, so if you recently installed a new mod or there was an update to a mod or the game, that might be the issue.
-Try disabling other mods and open an issue in this repository if you think the mods should work at the same time.
+Try disabling other mods and [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository if you think the mods should work at the same time.
 
 Try reinstalling the mod first by setting both `uninstall` and `firstTimeSetup` in the mod config to `true` and running the game.
 If that doesn't work, set only `uninstall` to `true`, run the game and then remove the mod from r2modman.
@@ -58,7 +58,7 @@ If you see an error in the console window that the game cannot be uninstalled be
 If you can't do that, set `uninstall` to the value the error message tells you. 
 This might break things in your save file, so don't do it if you don't have to.
 
-If that doesn't work, open an issue in this repository and upload your save files to it so I can investigate the issue.
+If that doesn't work, [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository and upload your save files to it so I can investigate the issue.
 </details>
 
 <details>
