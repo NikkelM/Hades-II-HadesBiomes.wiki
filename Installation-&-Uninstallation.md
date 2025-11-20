@@ -33,14 +33,12 @@ Windows may tell you the application is unresponsive - select waiting for it to 
 Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
 
 > [!NOTE]
-> With the current approach, these files will stay in your game folder and be read by the game even if you switch r2modman profiles or play vanilla.
-> This is not expected to cause any issues, as the data within these files should just not have any effect in these cases.
+> Some of the files required by the mod will stay in the installation folder and be read by the game even if you switch r2modman profiles or play vanilla.
+> This is not expected to cause any issues, as the data within the affected files can be read even without the mod's code being present.
 > If you want to make a clean switch, use the `uninstall` option in the mod config to remove the files from your game folder.
 
 > [!IMPORTANT]
-> Using this mod will copy files from the Hades installation folder to the Hades II folder.
-> This requires additional disk space.
-<!-- This requires at least an additional **XX** GB of disk space. -->
+> This mod requires at least 1GB of additional disk space.
 
 ## Uninstallation
 
