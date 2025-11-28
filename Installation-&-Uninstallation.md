@@ -12,8 +12,7 @@ It is recommended to have both Hades and Hades II installed through the same pla
 
 > [!CAUTION]
 > You should always make backups of your save files before installing mods, and regularly create new backups when using mods.
-> If something changes in the game, mods might break and corrupt your save files.
-> There is no guarantee that a mod cannot corrupt your save files, so make sure you have backups ready.
+> If something changes in the game, mods might break and your save files might not be able to be loaded until they are updated.
 
 > [!WARNING]
 > If you have modded Hades, please remove any mods before installing and when playing Hades II with this mod enabled, as mods for Hades directly modify game files and very likely will interfere with this mod's ability to read required data.
@@ -28,12 +27,12 @@ You will need to start the game once with the mod enabled to have r2modman gener
 
 That's it - when you next start the game, the mod will copy any required files from your Hades installation into your Hades II installation.
 This installation may take a while depending on your hardware, and you will see a black screen during the process.
-Windows may tell you the application is unresponsive - select waiting for it to respond and give it some time.
+Windows may tell you the application is unresponsive - select `Wait for it to respond` and give it some time.
 
 Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
 
 > [!NOTE]
-> Some of the files required by the mod will stay in the installation folder and be read by the game even if you switch r2modman profiles or play vanilla.
+> Some of the files required by the mod will stay in the installation folder and be read by the game even if you switch r2modman profiles, disable the mod or play vanilla.
 > This is not expected to cause any issues, as the data within the affected files can be read even without the mod's code being present.
 > If you want to make a clean switch, use the `uninstall` option in the mod config to remove the files from your game folder.
 
@@ -43,25 +42,11 @@ Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiome
 ## Uninstallation
 
 Before removing the mod from r2modman, you should set the `uninstall` option in the mod config to `true` and start the game once.
-This will remove any files that were copied from the Hades game folder from your Hades II installation.
+This will remove any files that were copied from the Hades game folder to your Hades II installation.
 If you remove the mod before uninstalling, these loose files will remain in the Hades II folder indefinitely, and may cause issues further down the line.
 
 If you ever have any issues with the mod, set both the `uninstall` and `firstTimeSetup` options to `true` and start the game once.
 This will first uninstall, and then install the mod again.
-
-### Error when uninstalling
-
-If you see an error like the following in the console when trying to uninstall the mod:
-
-`For at least one of your save files, the most recent run is/was a modded Hades run.`
-
-it means that for one of your save files, you are currently, or were most recently, in a modded run.
-The game remembers the most recent run and tries to load data from it when a save file is loaded.
-If you uninstall the mod, this will likely corrupt the current save file as logic the mod added is no longer available and you will need to load a backup save file, which may or may not exist.
-
-You should start a non-modded run in all of your save files before trying to uninstall the mod.
-If you think the error message is incorrect, you can set the `uninstall` config option to the value indicated by the error message to force an uninstallation.
-This is highly likely to corrupt your current save file, so make sure you have a good reason to do this, and have a backup save file ready.
 
 ## (Not recommended) Manual installation
 
