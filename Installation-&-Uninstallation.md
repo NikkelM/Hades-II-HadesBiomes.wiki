@@ -22,7 +22,7 @@ Add the mod to your r2modman profile as you would any other mod.
 r2modman will automatically install any other mods this mod needs to work correctly.
 
 If you have both Hades and Hades II installed in the same folder (i.e. the default `steamapps/common` folder for Steam games), you don't need to do anything else.
-Otherwise, change the `hadesGameFolder` config option in the mod config to point to the folder that contains your Hades installation, as an absolute path (by copying the path from your Windows Explorer address bar).
+Otherwise, change the `hadesGameFolder` config option in the mod config to point to the folder that contains your Hades installation, as an absolute path, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` for a Steam installation or `C:\Program Files (x86)\Epic Games\Games\Hades` for Epic Games (your paths may be different from the example). 
 You will need to start the game once with the mod enabled to have r2modman generate the config file.
 
 That's it - when you next start the game, the mod will copy any required files from your Hades installation into your Hades II installation.
