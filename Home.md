@@ -20,7 +20,7 @@ No.
 
 <details>
 <summary><h3>Do Hades mods (like Olympus Extra) work with this mod?</h3></summary>
-Mods for Hades will *not* work with this mod, as it only implements certain game elements from Hades into Hades II.
+Mods for Hades will <i>not</i> work with this mod, as it only implements certain game elements from Hades into Hades II.
 While using this mod please uninstall all Hades mods first to prevent any conflicts.
 
 To do so, rename your `Mods` folder in your Hades installation to something else, then run `modimporter.exe`.
