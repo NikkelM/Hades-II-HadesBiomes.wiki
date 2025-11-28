@@ -57,22 +57,8 @@ Please don't close the game, instead, monitor the installation progress through 
 Not all mods will work with this mod, so if you recently installed a new mod or there was an update to a mod or the game, that might be the issue.
 Try disabling other mods and [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository if you think the mods should work at the same time.
 
-Try reinstalling the mod first by setting both `uninstall` and `firstTimeSetup` in the mod config to `true` and running the game.
+Otherwise, try reinstalling the mod first by setting both `uninstall` and `firstTimeSetup` in the mod config to `true` and running the game.
 If that doesn't work, set only `uninstall` to `true`, run the game and then remove the mod from r2modman.
 
-If you see an error in the console window that the mod cannot be uninstalled because there is an active modded run in your save file, start a new normal run.
-If you can't do that, set `uninstall` to the value the error message tells you. 
-This might break things in your save file, so don't do it if you don't have to.
-
-If that doesn't work, [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository and upload your save files to it so I can investigate the issue.
-</details>
-
-<details>
-<summary><h3>After uninstalling this mod, the game says my save is corrupted!</h3></summary>
-
-This can happen if your last run was a modded Hades run, even if you already completed it.
-The game tries to always load some data from the last run when you enter the Crossroads.
-
-To fix the issue, re-install the mod and start a normal Hades II run in the Underworld or on the Surface, but do not give up by using "Undo Night".
-Then, try uninstalling the mod again.
+If that doesn't work, [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository and upload your save files and `LogOutput.log` to it so I can investigate the issue.
 </details>
