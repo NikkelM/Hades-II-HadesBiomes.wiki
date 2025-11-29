@@ -28,6 +28,11 @@ To reinstall your Hades mods, rename the folder back to `Mods` and run `modimpor
 </details>
 
 <details>
+<summary><h3>When trying to install this mod, I get errors relating to mods I have for Hades I</h3></summary>
+See the question above for the solution, you must uninstall Hades mods before you can properly use this mod. 
+</details>
+
+<details>
 <summary><h3>Does mod *x* for Hades II work with this mod?</h3></summary>
 
 Most mods should be compatible, but it is not guaranteed that their features will also work in Hades runs.
