@@ -1,11 +1,11 @@
 > [!NOTE]
-> This page is still under construction.
+> Just like the mod, this page is still in beta and under construction.
 > Do you have a question not listed or that you think should be answered here?
 > Please check if there might be an existing [Discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) for it, or create a new one!
 
 # FAQ
 
-### Do I need to own Hades to play with this mod?
+### Do I need to own Hades to use this mod?
 
 Yes.
 
