@@ -36,7 +36,7 @@ The following is a non-exhaustive list of mods that are known to not be compatib
 
 - None so far
 
-For minor known issues, see this list:
+For minor known incompatibilities, see this list:
 - [MelSkin](https://thunderstore.io/c/hades-ii/p/zerp/MelSkin/): Custom portraits will not show in dialogues that are driven by Zagreus.
 
 </details>
