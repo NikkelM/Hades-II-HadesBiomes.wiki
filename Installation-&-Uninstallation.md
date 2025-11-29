@@ -13,6 +13,7 @@ It is recommended to have both Hades and Hades II installed through the same pla
 > [!CAUTION]
 > You should always make backups of your save files before installing mods, and regularly create new backups when using mods.
 > If something changes in the game, mods might break and your save files might not be able to be loaded until they are updated.
+> To back up a save slot, back up all files starting with `Profile<Your Save Slot Number>` located in `C:\Users\<username>\Saved Games\Hades II`.
 
 > [!WARNING]
 > If you have modded Hades, please remove any mods before installing and when playing Hades II with this mod enabled, as mods for Hades directly modify game files and very likely will interfere with this mod's ability to read required data.
