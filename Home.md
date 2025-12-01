@@ -19,6 +19,13 @@ No.
 > Click on a question below to expand the answer.
 
 <details>
+<summary><h3>Can I install this mod on Steam Deck?</h3></summary>
+Yes! Follow [the Hades II Mod Wiki Steam Deck Guide](https://sgg-modding.github.io/Hades2ModWiki/docs/installing-mods/steam-deck) to learn how to use mods on Steam Deck.
+
+Make sure that <i>both</i> Hades and Hades II are installed on your internal drive, and not a microSD.
+</details>
+
+<details>
 <summary><h3>Do Hades mods (like Olympus Extra) work with this mod?</h3></summary>
 Mods for Hades will <i>not</i> work with this mod, as it only implements certain game elements from Hades into Hades II.
 While using this mod please uninstall all Hades mods first to prevent any conflicts.
@@ -28,7 +35,7 @@ To reinstall your Hades mods, rename the folder back to `Mods` and run `modimpor
 </details>
 
 <details>
-<summary><h3>When trying to install this mod, I get errors relating to mods I have for Hades I</h3></summary>
+<summary><h3>When trying to install this mod, I get errors relating to mods I have for Hades!</h3></summary>
 See the question above for the solution, you must uninstall Hades mods before you can properly use this mod. 
 </details>
 
