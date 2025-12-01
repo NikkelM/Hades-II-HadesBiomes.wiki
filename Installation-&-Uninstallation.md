@@ -42,7 +42,7 @@ Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiome
 
 ### Installing on Steam Deck
 
-For how to install this mod on Steam Deck, please follow the instructions in the [FAQ](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki#can-i-install-this-mod-on-steam-deck)
+For how to install this mod on Steam Deck, please follow the instructions in the [FAQ](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki#can-i-install-this-mod-on-steam-deck).
 
 ## Uninstallation
 
