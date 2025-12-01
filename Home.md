@@ -68,7 +68,7 @@ Please don't close the game, instead, monitor the installation progress through 
 </details>
 
 <details>
-<summary><h3>Something broke and my save is corrupted/x doesn't work anymore!</h3></summary>
+<summary><h3>Something broke and my save doesn't load/x doesn't work anymore!</h3></summary>
 
 Not all mods will work with this mod, so if you recently installed a new mod or there was an update to a mod or the game, that might be the issue.
 Try disabling other mods and [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository if you think the mods should work at the same time.
