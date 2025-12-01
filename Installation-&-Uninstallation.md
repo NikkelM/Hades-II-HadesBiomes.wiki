@@ -40,6 +40,10 @@ Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiome
 > [!IMPORTANT]
 > This mod requires at least 1GB of additional disk space.
 
+### Installing on Steam Deck
+
+For how to install this mod on Steam Deck, please follow the instructions in the [FAQ](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki#can-i-install-this-mod-on-steam-deck)
+
 ## Uninstallation
 
 Before removing the mod from r2modman, you should set the `uninstall` option in the mod config to `true` and start the game once.
