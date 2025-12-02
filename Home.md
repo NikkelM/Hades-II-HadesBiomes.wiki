@@ -56,9 +56,9 @@ For minor known incompatibilities, see this list:
 </details>
 
 <details>
-<summary><h3>I own Hades and Hades II on different PC platforms (Steam/Epic). Can I still play this mod?</h3></summary>
+<summary><h3>I own Hades and Hades II on different PC platforms (Steam/Epic/Microsoft Store). Can I still play this mod?</h3></summary>
 
-Yes. If you have Hades installed in a different folder from Hades II, such as when you own the games on different stores, you need to set the `hadesGameFolder` setting in the configuration file to the absolute path to your Hades installation, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` if installed through Steam or `C:\Program Files (x86)\Epic Games\Games\Hades` if installed through Epic Games (the actual path for your installation may be different from these examples!).
+Yes. If you have Hades installed in a different folder from Hades II, such as when you own the games on different stores, you need to set the `hadesGameFolder` setting in the configuration file to the absolute path to your Hades installation, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` if installed through Steam, `C:\Program Files (x86)\Epic Games\Games\Hades` if installed through Epic Games, or `C:/Xbox/Hades` for Microsoft Store/Game Pass (the actual path for your installation may be different from these examples!).
 </details>
 
 <details>
