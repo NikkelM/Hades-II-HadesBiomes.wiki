@@ -57,7 +57,11 @@ This will first uninstall, and then install the mod again.
 
 > [!WARNING]
 > This approach is not recommended.
-> Use it only if you want to contribute to the mod and need to manually build a local copy.
+> Use it only if you want to contribute to the mod or get an early version and need to manually build a local copy.
 
-Use `tcli build` in the root of the repository to build the package.
-In r2modman, use `Import local mod` to add the package to your profile.
+Fork and clone the repository (for contributions), or download a `.zip` of the latest main branch, using the `<> Code` button on the main page (for early testing).
+
+You will need the [Thunderstore CLI](https://github.com/thunderstore-io/thunderstore-cli/releases) executable, and place the `tcli.exe` in the root directory of the repository, at the level of the `thunderstore.toml` file.
+
+Use `tcli build` from a command line to build the package, it will be placed in the `build` folder.
+In r2modman, use `Import local mod` to add the built package `.zip` to your profile.
