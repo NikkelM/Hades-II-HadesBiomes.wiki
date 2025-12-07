@@ -19,8 +19,12 @@ It is recommended to have both Hades and Hades II installed through the same pla
 > If you have modded Hades, please remove any mods before installing and when playing Hades II with this mod enabled, as mods for Hades directly modify game files and very likely will interfere with this mod's ability to read required data.
 > You can uninstall mods by renaming the `Mods` folder in your Hades installation to something else, and running `modimporter.exe`.
 
-Add the mod to your r2modman profile as you would any other mod.
-r2modman will automatically install any other mods this mod needs to work correctly.
+You can install this mod just like any other Hades II mod available on [Thunderstore](https://thunderstore.io/c/hades-ii/), the recommended mod manager is [r2modman](https://thunderstore.io/c/hades-ii/p/ebkr/r2modman/).
+Install r2modman by using `Manual Download` on the linked page, and running the setup executable in the downloaded `.zip` file.
+
+Afterwards, you can find *Zagreus' Journey* on the `Online` tab in r2modman, or use `Install with Mod Manager` on the [mod's Thunderstore page](https://thunderstore.io/c/hades-ii/p/NikkelM/Zagreus_Journey/).
+The mod manager will automatically install any other mods this mod needs to work correctly.
+Start the game through the mod manager to make sure mods are enabled - use the `Start Modded` button on the top left.
 
 If you have both Hades and Hades II installed in the same folder (i.e. the default `steamapps/common` folder for Steam games), you don't need to do anything else.
 Otherwise, change the `hadesGameFolder` config option in the mod config to point to the folder that contains your Hades installation, as an absolute path, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` for a Steam installation or `C:\Program Files (x86)\Epic Games\Games\Hades` for Epic Games (your paths may be different from the example). 
@@ -29,6 +33,9 @@ You will need to start the game once with the mod enabled to have r2modman gener
 That's it - when you next start the game, the mod will copy any required files from your Hades installation into your Hades II installation.
 This installation may take a while depending on your hardware, and you will see a black screen during the process.
 Windows may tell you the application is unresponsive - select `Wait for it to respond` and give it some time.
+You can follow along the installation progress in the console window that opens when playing the game modded.
+
+If the mod was installed successfully, a popup will open in the Training Grounds to let you know.
 
 Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
 
