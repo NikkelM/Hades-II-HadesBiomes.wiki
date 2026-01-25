@@ -7,7 +7,7 @@
 
 ### Do I need to own Hades to use this mod?
 
-Yes.
+Yes. You need to own Hades on PC for either Steam, Epic Games or through the Xbox Game Pass or Windows Store.
 
 ### Can you update the mod so I don't need Hades to use it?
 
@@ -51,7 +51,7 @@ The following is a non-exhaustive list of mods that are known to not be compatib
 - None so far
 
 For minor known incompatibilities, see this list:
-- [MelSkin](https://thunderstore.io/c/hades-ii/p/zerp/MelSkin/): Custom portraits will not show in dialogues that are driven by Zagreus.
+- [MelSkin](https://thunderstore.io/c/hades-ii/p/zerp/MelSkin/): Custom skins will not show in dialogues that are driven by Zagreus.
 
 </details>
 
@@ -67,6 +67,12 @@ Yes. If you have Hades installed in a different folder from Hades II, such as wh
 When the game is first started with the mod installed, it needs to copy some files from your Hades game folder to the Hades II folder.
 Depending on your hardware, this may take a little longer and cause the game to seemingly freeze.
 Please don't close the game, instead, monitor the installation progress through the Hell2Modding console that is opened when you start the game modded.
+</details>
+
+<details>
+<summary><h3>I also play on Switch, does this mod work with cross-saves?</h3></summary>
+
+Yes, you can still use this mod, as long as you don't attempt to continue an ongoing Zagreus' Journey run on Switch - you need to be in the Crossroads or a vanilla Hades II run when cross-saving and continuing play on your Switch or Switch 2.
 </details>
 
 <details>
