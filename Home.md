@@ -70,7 +70,7 @@ Please don't close the game, instead, monitor the installation progress through 
 </details>
 
 <details>
-<summary><h3>I also play on Switch, does this mod work with cross-saves?</h3></summary>
+<summary><h3>I also play on Switch/Switch 2, does this mod work with cross-saves?</h3></summary>
 
 Yes, you can still use this mod, as long as you don't attempt to continue an ongoing Zagreus' Journey run on Switch - you need to be in the Crossroads or a vanilla Hades II run when cross-saving and continuing play on your Switch or Switch 2.
 </details>
