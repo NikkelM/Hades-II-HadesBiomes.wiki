@@ -73,6 +73,10 @@ Please don't close the game, instead, monitor the installation progress through 
 <summary><h3>I also play on Switch/Switch 2, does this mod work with cross-saves?</h3></summary>
 
 Yes, you can still use this mod, as long as you don't attempt to continue an ongoing Zagreus' Journey run on Switch - you need to be in the Crossroads or a vanilla Hades II run when cross-saving and continuing play on your Switch or Switch 2.
+
+However, please be aware that there are some minor limitations when using cross-saves:
+- Any Zagreus' Journey cosmetics you have equipped will disappear when you load the save on Switch - they should reappear once you load the game on PC again, as long as you don't change the equipped cosmetic to a vanilla one.
+- Some streak-related dialogues or voicelines that check for events in previous Zagreus' Journey runs will not play if your last or last few Zagreus' Journey runs are not within the last 10 runs in total - the game saves less data for older runs, and if the mod is not active (when playing on Switch), it cannot prevent this data from being removed. This doesn't have any deeper gameplay consequences.
 </details>
 
 <details>
