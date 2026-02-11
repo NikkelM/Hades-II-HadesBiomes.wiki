@@ -48,7 +48,7 @@ Most mods should be compatible, but it is not guaranteed that their features wil
 
 The following is a non-exhaustive list of mods that are known to not be compatible:
 
-- None so far
+- [SortedStatScreen](https://thunderstore.io/c/hades-ii/p/ellomenop/SortedStatScreen/) should be uninstalled even if not using Zagreus' Journey, as it has not been updated for Hades II 1.0. When used with Zagreus' Journey, some required data cannot be loaded and you will see issues with missing texts and textures and some gameplay features such as resource gathering not working.
 
 For minor known incompatibilities, see this list:
 - [MelSkin](https://thunderstore.io/c/hades-ii/p/zerp/MelSkin/): Custom skins will not show in dialogues that are driven by Zagreus.
