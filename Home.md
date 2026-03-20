@@ -7,7 +7,7 @@
 
 ### Do I need to own Hades to use this mod?
 
-Yes. You need to own Hades on PC for either Steam, Epic Games or through the Xbox Game Pass or Windows Store.
+Yes. You need to own Hades on PC for either Steam, Epic Games or through Xbox Game Pass (PC) or the Windows Store.
 
 ### Can you update the mod so I don't need Hades to use it?
 
