@@ -1,5 +1,4 @@
 > [!NOTE]
-> Just like the mod, this page is still in beta and under construction.
 > Do you have a question not listed or that you think should be answered here?
 > Please check if there might be an existing [Discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) for it, or create a new one!
 
@@ -7,7 +6,7 @@
 
 ### Do I need to own Hades to use this mod?
 
-Yes. You need to own Hades on PC for either Steam, Epic Games or through Xbox Game Pass (PC) or the Windows Store.
+Yes. You need to own Hades on PC/Steam Deck for either Steam, Epic Games or through Xbox Game Pass (PC) or the Windows Store.
 
 ### Can you update the mod so I don't need Hades to use it?
 
@@ -44,19 +43,18 @@ See the question above for the solution, you must uninstall Hades mods before yo
 <details>
 <summary><h3>I own Hades and Hades II on different stores (Steam/Epic/Microsoft). Can I still play this mod?</h3></summary>
 
-Yes. If you have Hades installed in a different folder from Hades II, such as when you own the games on different stores, you need to set the `hadesGameFolder` setting in the configuration file to the absolute path to your Hades installation, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` if installed through Steam, `C:\Program Files (x86)\Epic Games\Games\Hades` if installed through Epic Games, or `C:/Xbox/Hades` for Microsoft Store/Game Pass (the actual path for your installation may be different from these examples!).
+Yes. If you have Hades installed in a different folder from Hades II, such as when you own the games on different stores, you need to set the `hadesGameFolder` setting in the configuration file to the absolute path to your Hades installation. Start the game once with the mod installed to generate the file, then open it through the "Config Editor" page in your mod manager. Then, add the path to the Hades installation, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` if installed through Steam, `C:\Program Files (x86)\Epic Games\Games\Hades` if installed through Epic Games, or `C:/Xbox/Hades` for Microsoft Store/Game Pass (the actual path for your installation may be different from these examples!).
 </details>
 
 <details>
-<summary><h3>When first starting/installing the mod, my game stops responding/I see a black screen!</h3></summary>
+<summary><h3>When first starting/installing the mod, the game takes very long to load!</h3></summary>
 
 When the game is first started with the mod installed, it needs to copy some files from your Hades game folder to the Hades II folder.
-Depending on your hardware, this may take a little longer and cause the game to seemingly freeze.
-Please don't close the game, instead, monitor the installation progress through the Hell2Modding console that is opened when you start the game modded.
+Depending on your hardware, this may take a few minutes, causing the loading screen on this first launch only to take longer than usual.
 </details>
 
 <details>
-<summary><h3>I also play on Switch/Switch 2, does this mod work with cross-saves?</h3></summary>
+<summary><h3>I also play Hades II on Switch/Switch 2, does this mod work with cross-saves?</h3></summary>
 
 Yes, you can still use this mod, as long as you don't attempt to continue an ongoing Zagreus' Journey run on Switch - you need to be in the Crossroads or a vanilla Hades II run when cross-saving and continuing play on your Switch or Switch 2.
 
@@ -75,4 +73,10 @@ Otherwise, try reinstalling the mod first by setting both `uninstall` and `first
 If that doesn't work, set only `uninstall` to `true`, run the game and then remove the mod from r2modman.
 
 If that doesn't work, [start a discussion](https://github.com/NikkelM/Hades-II-HadesBiomes/discussions) in this repository and upload your save files and `LogOutput.log` to it so I can investigate the issue.
+</details>
+
+<details>
+<summary><h3>Do I need to have a Hades save file to use this mod?</h3></summary>
+
+No. This mod does not use or modify your Hades save files at all, so it does not matter where in the story you are, or if you have even started the game before using this mod.
 </details>
