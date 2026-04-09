@@ -9,4 +9,4 @@ You should uninstall or disable these mods through your mod manager when using Z
 For minor known incompatibilities, see the following list.
 You can still use these mods, but they or some of their features may not work in Zagreus' Journey runs.
 
-- [MelSkin](https://thunderstore.io/c/hades-ii/p/zerp/MelSkin/): Custom skins will not show in dialogues that are driven by Zagreus.
+- None so far
