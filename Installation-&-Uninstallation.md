@@ -1,7 +1,7 @@
 ## Prerequisites
 
 In order to use this mod you _must_ have Hades installed on your system when playing Hades II.
-You must not uninstall Hades after installing the mod, as the mod will not work without it.
+You cannot uninstall Hades after installing the mod, as the mod will not work without it.
 
 It is recommended to have both Hades and Hades II installed through the same platform (e.g. both through Steam or both through Epic), and in the same parent directory, but it is not necessary.
 
@@ -25,6 +25,7 @@ Install r2modman by using `Manual Download` on the linked page, and running the 
 Afterwards, you can find *Zagreus' Journey* on the `Online` tab in r2modman, or use `Install with Mod Manager` on the [mod's Thunderstore page](https://thunderstore.io/c/hades-ii/p/NikkelM/Zagreus_Journey/).
 The mod manager will automatically install any other mods this mod needs to work correctly.
 Start the game through the mod manager to make sure mods are enabled - use the `Start Modded` button on the top left.
+You can find Steam launch arguments on the Help page in r2modman, which will start the game with mods from Steam once set.
 
 If you have both Hades and Hades II installed in the same folder (i.e. the default `steamapps/common` folder for Steam games), you don't need to do anything else.
 Otherwise, change the `hadesGameFolder` config option in the mod config to point to the folder that contains your Hades installation, as an absolute path, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` for a Steam installation or `C:\Program Files (x86)\Epic Games\Games\Hades` for Epic Games (your paths may be different from the example). 
@@ -48,7 +49,7 @@ For instructions on how to install this mod on Steam Deck, please follow the ins
 
 To uninstall this mod, simply remove it in r2modman.
 You can also disable it, which will have the same effect, but leave the mod's files on your device in case you would like to enable it again in the future.
-When disabled, the game and mod manager will not be influenced by these files.
+When disabled, the game and mod manager will not be influenced by these files, so you can play vanilla and with other profiles without any issues.
 
 ## (Not recommended) Manual installation
 
