@@ -51,6 +51,8 @@ Yes. If you have Hades installed in a different folder from Hades II, such as wh
 
 When the game is first started with the mod installed, it needs to copy some files from your Hades game folder to the Hades II folder.
 Depending on your hardware, this may take a few minutes, causing the loading screen on this first launch only to take longer than usual.
+
+If the mod was installed successfully, you will see a new logo in the main menu, and get a popup when entering the Training Grounds.
 </details>
 
 <details>
