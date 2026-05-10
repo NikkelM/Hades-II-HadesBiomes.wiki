@@ -1,13 +1,21 @@
-The mod has a number of configuration options, with which you can control its behaviour, mostly related to installation and debugging:
+## How to edit the configuration file
+ 
+The configuration file is generated after the first game launch with the mod enabled.
+ 
+If you installed the mod using **r2modman** or the **Thunderstore Mod Manager**, you can edit the config directly in the mod manager under the **Config editor** tab. Make sure to save the file once done.
+ 
+If you installed the mod manually, the configuration file is located at:
 
-# Configuration options
-
+`ReturnOfModding\config\NikkelM-Zagreus_Journey.cfg`
+ 
+## Configuration options
+ 
 | Name | Type | Default | Description |
 | --- | ---| --- | --- |
-| `enabled` | `boolean` | `true` | Whether the mod is enabled or not. Uninstallation will set this to `false` automatically. Manually setting this to `false` will also trigger an uninstall. |
-| `firstTimeSetup` | `boolean` | `true` | If set to `true`, the mod will copy required files from the `hadesGameFolder` to the mod installation directory when the game is started the next time. These files will be removed if you later uninstall the mod. This process will set this variable to false afterwards. You normally do not need to change this yourself. Only set this to `true` when you want to manually re-install the mod. Remember to also have `enabled` set to `true`. |
-| `uninstall` | `boolean` | `false` | [Deprecated - you should no longer need to use this] Set this to `true` and start the game once to run uninstall steps, which removes files copied from the `hadesGameFolder` from the mod installation directory. Uninstalling the mod in the mod manager has the same effect. To re-install, set both `uninstall` and `firstTimeSetup` to `true`. If `firstTimeSetup` is not also set to `true`, `enabled` will be set to `false` after uninstalling. |
-| `hadesGameFolder` | `string` | `root`  | The path to the Hades game folder. When set to `root`, resolves to a folder named `Hades` in the same parent folder as your Hades II installation. I.e., leave like this if you have both games installed through the same store and on the same drive. Otherwise, set this to an absolute path to your Hades installation folder, such as `C:\Program Files (x86)\Steam\steamapps\common\Hades` for a Steam installation, `C:\Program Files (x86)\Epic Games\Games\Hades` for Epic Games, or `C:\Xbox\Hades` for the Microsoft Store (your paths may be different from the example). |
-| `logLevel` | `integer` | 4 | What kinds of logs should be printed to the console. Set a higher level to see more detailed logs. Set to one of: 0 = Off/No logs, 1 = Errors, 2 = Warnings, 3 = Info, 4 = Debug |
+| `enabled` | `boolean` | `true` | Whether the mod is enabled or not. Do not set this to `false` while in a Zagreus' Journey run or region! |
+| `firstTimeSetup` | `boolean` | `true` | If set to `true`, the mod will copy required files from the `hadesGameFolder` to the mod installation directory when the game is started the next time. These files will be removed if you later uninstall the mod. This process will set this variable to `false` afterwards. You normally do not need to change this yourself. Only set this to `true` when you want to manually re-install the mod. Remember to also have `enabled` set to `true`. |
+| `uninstall` | `boolean` | `false` | [Deprecated - you should no longer need to use this] Set this to `true` and start the game to uninstall the mod, which removes files copied from the `hadesGameFolder` from the mod installation directory. Uninstalling the mod in the mod manager has the same effect. To re-install, set both `uninstall` and `firstTimeSetup` to `true`. If `firstTimeSetup` is not also set to `true`, `enabled` will be set to `false` after uninstalling. |
+| `hadesGameFolder` | `string` | `root` | The path to the Hades game folder. When set to `root`, resolves to the `Hades` directory in the same parent directory as your Hades II installation. I.e., leave like this if you have both games installed through the same store and on the same drive. Otherwise, set to the full path of your Hades installation, e.g. `C:\Program Files (x86)\Steam\steamapps\common\Hades` for Steam, `C:\Program Files (x86)\Epic Games\Games\Hades` for Epic Games or `C:\Xbox\Hades` for the Microsoft Store. |
+| `logLevel` | `integer` | `4` | What kinds of logs should be printed to the console. Set a higher level to see more detailed logs. Set to one of: 0 = Off/No logs, 1 = Errors, 2 = Warnings, 3 = Info, 4 = Debug |
 | `z_ExcludeFromDreamDives` | `boolean` | `false` | If set to `true`, Tartarus, Asphodel, Elysium and Styx will *not* appear in Dream Dives. |
-| `z_SpeedrunForceTwoSack` | `boolean` | `false` | If set to `true`, the Satyr Sack in Styx will always spawn in the second room. |
+| `z_SpeedrunForceTwoSack` | `boolean` | `false` | If set to `true`, the Satyr Sack in Styx will always spawn in the second wing. |
