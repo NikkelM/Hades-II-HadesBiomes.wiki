@@ -1,6 +1,6 @@
 # Localization/Translation
 
-You can contribute to this mod by translating (localizing) text it adds into your native language.
+You can contribute to this mod by translating (localizing) text it adds into your native language and be featured in the mod's credits in-game.
 The mod adds a number of new incantations, cosmetics, boons and other texts that need translation into the different languages supported by Hades II.
 In addition to this, Hades II supports more languages than Hades did (Hades II added Greek, Turkish, Ukrainian and Traditional Chinese), meaning that for these languages, even more text (such as boss and NPC dialogues) are currently in English only.
 
