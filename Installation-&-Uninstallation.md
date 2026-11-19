@@ -39,7 +39,7 @@ If the mod was installed successfully, you will see a new logo appear in the mai
 Please also review the [FAQ page](https://github.com/NikkelM/Hades-II-HadesBiomes/wiki) for any questions around the mod and installation.
 
 > [!IMPORTANT]
-> This mod requires an additional 5GB of disk space.
+> This mod requires an additional 5.7GB of disk space.
 
 ### Installing on Steam Deck
 
