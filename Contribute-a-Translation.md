@@ -78,5 +78,9 @@ For cosmetics, Hades II has certain rules it follows for each cosmetic item and 
 
 ### One more thing
 
-Zagreus' Journey automatically installs  the [Hades OST for the Music Maker](https://github.com/NikkelM/Hades-II-UnlockHadesMusic) mod, which adds one new incantation to unlock music from the Hades soundtrack at the Music Maker.
-You can localize this incantation using the same approach as for the other `.sjson` files before by translating the relevant file at this path: [src/Game/Text/HelpText.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-UnlockHadesMusic/tree/main/src/Game/Text).
+Zagreus' Journey automatically installs the [Hades OST for the Music Maker](https://github.com/NikkelM/Hades-II-UnlockHadesMusic) and [Dracon Familiar](https://github.com/NikkelM/Hades-II-DraconFamiliar) mods, which both have some texts that can be translated too.
+You can localize the texts they add using the same approach as for the other `.sjson` files, and find the relevant files at the following paths:
+
+For *Hades OST for the Music Maker*: [src/Game/Text/HelpText.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-UnlockHadesMusic/tree/main/src/Game/Text)
+
+For *Dracon Familiar*: [data/Hell2Modding-SJSON/Text/\<content type\>.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-DraconFamiliar/tree/main/data/Hell2Modding-SJSON/Text)
