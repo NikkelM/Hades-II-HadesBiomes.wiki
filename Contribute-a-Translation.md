@@ -9,7 +9,7 @@ This is the current localization progress:
 Fully localized:
 
 - French (`fr`) (by [@JeanDupin](https://www.github.com/JeanDupin))
-- Spanish (`es`) (by [Víctor Viu](https://www.reddit.com/user/Tough_Passion_1603/)
+- Spanish (`es`) (by [Víctor Viu](https://www.reddit.com/user/Tough_Passion_1603/))
 
 Need localization for mod content:
 
