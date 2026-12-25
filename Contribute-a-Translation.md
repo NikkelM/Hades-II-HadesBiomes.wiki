@@ -9,11 +9,11 @@ This is the current localization progress:
 Fully localized:
 
 - French (`fr`) (by [@JeanDupin](https://www.github.com/JeanDupin))
+- Spanish (`es`) (by [Víctor Viu](https://www.reddit.com/user/Tough_Passion_1603/)
 
 Need localization for mod content:
 
 - German (`de`)
-- Spanish (`es`)
 - Italian (`it`)
 - Japanese (`ja`)
 - Korean (`ko`)
@@ -45,6 +45,7 @@ Create a post in the `#help-h2` channel, and I'll get in touch with you.
 ### Everything except Cosmetics
 
 You can find most texts in the [data/Hell2Modding-SJSON/Text/\<language shorthand\>](https://github.com/NikkelM/Hades-II-HadesBiomes/tree/main/data/Hell2Modding-SJSON/Text) folders of the mod repository.
+Some additional texts are in the [src/Game/Text/\<language shorthand\>](https://github.com/NikkelM/Hades-II-HadesBiomes/tree/main/src/Game/Text) folders.
 
 Each folder contains a number of `.sjson` files, which have entries such as this:
 
@@ -70,9 +71,11 @@ The above snippet would look like this if translated into e.g. French:
 
 For some sections, I have added comments describing limitations, e.g. maximum lengths of certain items, so that they fit into the space the game provides for the text.
 
+Installation error message: [src/Game/Text/\<language shorthand\>/ShellText.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-HadesBiomes/tree/main/src/Game/Text) (`installHadesModsFailureText`)
+
 ### Cosmetics
 
-For Cosmetics, texts are located in [src/Scripts/CosmeticsData.lua](https://github.com/NikkelM/Hades-II-HadesBiomes/tree/main/src/Scripts/CosmeticsData.lua), directly assigned to each cosmetic item.
+For Cosmetics, texts are located in [src/Scripts/CosmeticsData.lua](https://github.com/NikkelM/Hades-II-HadesBiomes/blob/main/src/Scripts/CosmeticsData.lua), directly assigned to each cosmetic item.
 To add a translation for an item, remove the comment (leading `--`) in front of your language's shorthand (e.g. `fr` for French).
 For cosmetics, Hades II has certain rules it follows for each cosmetic item and language, e.g. in English, all cosmetics follow the `<Type>, <Name>` format, while in e.g. French they follow `<Type> <Name>` without a comma - these rules are documented in the first cosmetic in the file for your convenience.
 
@@ -81,6 +84,13 @@ For cosmetics, Hades II has certain rules it follows for each cosmetic item and 
 Zagreus' Journey automatically installs the [Hades OST for the Music Maker](https://github.com/NikkelM/Hades-II-UnlockHadesMusic) and [Dracon Familiar](https://github.com/NikkelM/Hades-II-DraconFamiliar) mods, which both have some texts that can be translated too.
 You can localize the texts they add using the same approach as for the other `.sjson` files, and find the relevant files at the following paths:
 
-For *Hades OST for the Music Maker*: [src/Game/Text/HelpText.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-UnlockHadesMusic/tree/main/src/Game/Text)
+For *Hades OST for the Music Maker*:
 
-For *Dracon Familiar*: [data/Hell2Modding-SJSON/Text/\<content type\>.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-DraconFamiliar/tree/main/data/Hell2Modding-SJSON/Text)
+- [src/Game/Text/HelpText.\<language shorthand\>.sjson.lua](https://github.com/NikkelM/Hades-II-UnlockHadesMusic/tree/main/src/Game/Text) - Incantation
+- [src/Scripts/MusicPlayerData.lua](https://github.com/NikkelM/Hades-II-UnlockHadesMusic/blob/main/src/Scripts/MusicPlayerData.lua) - Song names and descriptions (`el`, `tr`, `uk`, `zh-TW` only)
+
+For *Dracon Familiar*:
+
+- [data/Hell2Modding-SJSON/Text/\<language shorthand\>](https://github.com/NikkelM/Hades-II-DraconFamiliar/tree/main/data/Hell2Modding-SJSON/Text) - `Z_CodexText.<language shorthand>.DraconFamiliar.sjson`, `Z_HelpText.<language shorthand>.DraconFamiliar.sjson` and `Z_TraitText.<language shorthand>.DraconFamiliar.sjson`
+- [src/Scripts/FamiliarCostumeData.lua](https://github.com/NikkelM/Hades-II-DraconFamiliar/blob/main/src/Scripts/FamiliarCostumeData.lua) - Forms/Costumes
+- [src/Scripts/CosmeticsData.lua](https://github.com/NikkelM/Hades-II-DraconFamiliar/blob/main/src/Scripts/CosmeticsData.lua) - Cosmetics
